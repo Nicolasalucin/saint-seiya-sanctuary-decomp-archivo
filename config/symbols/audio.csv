@@ -1,0 +1,8 @@
+address,name,kind,confidence,finding
+0x001CC8C0,sound_bank_play_001CC8C0,function,media,F-0142
+0x001CE8B0,stream_player_set_volume_001CE8B0,function,alta,F-0142
+0x001CEAA0,stream_player_play_file_001CEAA0,function,alta,F-0142
+0x001CEE00,stream_voice_stop_001CEE00,function,media,F-0142
+0x001CF210,stream_voice_release_if_finished_001CF210,function,alta,F-0142
+0x001CF640,stream_voice_start_001CF640,function,media,F-0142
+0x0021F580,sound_bank_play_at_0021F580,function,alta,F-0142

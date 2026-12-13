@@ -24,7 +24,7 @@ def functions(path):
 def written(folder):
     found = set()
     for source in Path(folder).glob("*.cpp"):
-        found |= {int(a, 16) for a in re.findall(r"case\s+0x([0-9A-Fa-f]+)u?\s*:", source.read_text(encoding="utf-8"))}
+        found |= {int(a, 16) for a in re.findall(r"case\s+0x([0-9A-Fa-f]+)u?\s*:(?!\s*goto)", source.read_text(encoding="utf-8"))}
     return found
 
 
@@ -32,7 +32,7 @@ def automatic(folder):
     """Reemplazos de tools/re/batch_recomp.py (overrides_auto.inc): pasaje mecanico, se cuentan aparte."""
     path = Path(folder) / "overrides_auto.inc"
     text = path.read_text(encoding="utf-8") if path.exists() else ""
-    return {int(a, 16) for a in re.findall(r"case 0x([0-9A-F]+)u:", text)}
+    return {int(a, 16) for a in re.findall(r"case 0x([0-9A-F]+)u:(?!\s*goto)", text)}
 
 
 def discovered(folder):
@@ -54,7 +54,7 @@ def addresses(path):
     return {int(l, 16) for l in lines if l}
 
 
-def report(funcs, names, done, hooked=frozenset(), tested=frozenset(), auto=frozenset(), classes=None):
+def report(funcs, names, done, hooked=frozenset(), tested=frozenset(), auto=frozenset(), classes=None, perf=""):
     """Contenido de docs/re/PROGRESO.md."""
     zones = (("Juego", 0, 1 << 32), ("Pantalla de idiomas", 0x353000, 0x357000))
     out = ["# Avance de las funciones", "",
@@ -73,16 +73,26 @@ def report(funcs, names, done, hooked=frozenset(), tested=frozenset(), auto=froz
     if auto:
         out += ["", f"Reemplazos automaticos (`overrides_auto.inc`; pasaje mecanico, no es codigo entendido, no cuenta como escrita): "
                 f"{len(auto)}."]
+        whole = summary(funcs, done | auto)
+        out += ["", f"Recompiladas en total (a mano + automaticas): {whole[0]} de {whole[1]} funciones "
+                f"({100 * whole[0] / whole[1] if whole[1] else 0:.2f} %)."]
     if classes:
         total = sum(classes.values())
         out += ["", "Reparto de `tools/re/triage.py` (por instrucciones; detalle en `TRIAGE.csv`):", "",
                 "| Clase | Funciones |", "|---|---|"]
         out += [f"| {k} | {n} |" for k, n in sorted(classes.items(), key=lambda x: -x[1])] + [f"| total | {total} |"]
+    if perf.strip():
+        out += ["", perf.strip()]
     out += ["", "| Direccion | Nombre | Confianza | Escrita | Probada en el juego |", "|---|---|---|---|---|"]
     for a in sorted(set(names) | done):
         name, confidence = names.get(a, ("(sin nombre)", "-"))
         out.append(f"| 0x{a:08X} | {name} | {confidence} | {'si' if a in done else 'no'} | {'si' if a in tested else 'no'} |")
     return "\n".join(out) + "\n"
+
+
+def perf_text(path=ROOT / "docs" / "re" / "RENDIMIENTO.md"):
+    """Mediciones de velocidad escritas a mano (docs/re/RENDIMIENTO.md); se copian tal cual al informe."""
+    return Path(path).read_text(encoding="utf-8") if Path(path).exists() else ""
 
 
 def triage_counts(path=ROOT / "docs" / "re" / "TRIAGE.csv"):
@@ -116,7 +126,8 @@ def main():
     if args.write:
         (ROOT / "docs" / "re" / "PROGRESO.md").write_text(report(funcs, names, done, addresses(ROOT / "config" / "overrides.txt"),
                                                               addresses(ROOT / "config" / "overrides_tested.txt"),
-                                                              automatic(ROOT / "src" / "overrides"), triage_counts()), encoding="utf-8", newline="\n")
+                                                              automatic(ROOT / "src" / "overrides"), triage_counts(), perf_text()),
+                                                              encoding="utf-8", newline="\n")
     known = summary(funcs, set(names))
     print(f"Descubiertas (con nombre): {known[0]} de {known[1]}")
     print(line("Juego", summary(funcs, done)))

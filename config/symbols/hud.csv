@@ -1,0 +1,14 @@
+address,name,kind,confidence,finding
+0x001C6080,hud_create_clock_001C6080,function,alta,F-0142
+0x001C6180,hud_create_life_bar_001C6180,function,alta,F-0142
+0x001C62B0,hud_load_texture_001C62B0,function,media,F-0142
+0x001C6410,hud_unpack_if_compressed_001C6410,function,alta,F-0142
+0x001C6500,hud_request_file_001C6500,function,alta,F-0142
+0x001C6550,hud_files_are_loading_001C6550,function,alta,F-0142
+0x001C6600,hud_request_gauge_files_001C6600,function,alta,F-0142
+0x001C66C0,hud_allocate_file_requests_001C66C0,function,alta,F-0142
+0x001C6D50,hud_clock_place_hidden_001C6D50,function,media,F-0142
+0x001C6E30,hud_clock_construct_001C6E30,function,alta,F-0142
+0x001C7100,hud_voice_sequence_update_001C7100,function,media,F-0142
+0x001C7A30,hud_life_bar_update_001C7A30,function,alta,F-0142
+0x001C9000,hud_life_bar_set_life_001C9000,function,alta,F-0142

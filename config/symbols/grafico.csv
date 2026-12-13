@@ -1,0 +1,8 @@
+address,name,kind,confidence,finding
+0x001CCC70,sound_load_ssd_modules_001CCC70,function,alta,F-0151
+0x002B7780,ssd_client_init_002B7780,function,media,F-0151
+0x0031E840,frame_swap_if_paths_idle_0031E840,function,media,F-0151
+0x0031F7F0,frame_clear_gs_signal_and_finish_0031F7F0,function,media,F-0151
+0x00324A80,display_swap_buffers_00324A80,function,alta,F-0151
+0x00324BD0,display_construct_00324BD0,function,alta,F-0151
+0x003250B0,display_clear_vram_003250B0,function,alta,F-0151

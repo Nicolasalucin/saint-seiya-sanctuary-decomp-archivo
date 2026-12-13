@@ -23,9 +23,9 @@ address,name,kind,confidence,finding
 0x00353170,maybe_DestroyGlowTask,function,media,F-0120
 0x00353300,maybe_ShowHighlight,function,media,F-0120
 0x00353720,maybe_QueryChild,function,media,F-0120
-0x003539C0,maybe_DestroyLanguageScreen,function,media,F-0120
-0x00353D90,maybe_ResetLanguageScreen,function,media,F-0120
-0x00353DA0,maybe_ConstructLanguageScreen,function,media,F-0120
+0x003539C0,demo_story_destroy_003539C0,function,alta,F-0148
+0x00353D90,demo_story_reset_00353D90,function,alta,F-0148
+0x00353DA0,demo_story_construct_00353DA0,function,alta,F-0148
 0x00356340,maybe_ReleaseLanguageAssets,function,media,F-0120
 0x00356770,maybe_ReleaseMenuMembers,function,media,F-0120
 0x00356E20,maybe_ChildFlagOrOne,function,media,F-0120
@@ -47,8 +47,8 @@ address,name,kind,confidence,finding
 0x00357A00,maybe_DestroyNode_357A00,function,media,F-0124
 0x00357A70,maybe_DestroyNode_357A70,function,media,F-0124
 0x00357DB0,maybe_ReleaseHeldObject,function,media,F-0124
-0x00357DF0,maybe_ResetRecord,function,media,F-0124
-0x00357E00,maybe_ConstructHolderTask,function,media,F-0124
+0x00357DF0,opening_movie_reset_00357DF0,function,alta,F-0148
+0x00357E00,opening_movie_construct_00357E00,function,alta,F-0148
 0x00353AD0,maybe_UpdateTwoTaskScreen,function,media,F-0125
 0x00354530,maybe_BobSelectedCell,function,media,F-0125
 0x00354740,maybe_MoveColumn,function,media,F-0125

@@ -1,0 +1,17 @@
+address,name,kind,confidence,finding
+0x0033A5E0,ai_control_decide_0033A5E0,function,media,F-0149
+0x0033A6E0,ai_control_load_parameters_0033A6E0,function,alta,F-0149
+0x0033AE50,ai_control_try_big_bang_attack_0033AE50,function,alta,F-0149
+0x0033B190,ai_control_try_revive_0033B190,function,alta,F-0149
+0x0033B530,ai_control_try_cosmo_0033B530,function,alta,F-0149
+0x0033B880,ai_control_try_special_0033B880,function,alta,F-0149
+0x0033BD80,ai_control_throw_attack_0033BD80,function,media,F-0149
+0x0033BE90,ai_control_pick_attack_0033BE90,function,media,F-0149
+0x0033C4D0,ai_control_try_attack_0033C4D0,function,alta,F-0149
+0x0033CFA0,ai_control_try_guard_0033CFA0,function,alta,F-0149
+0x0033D720,ai_control_try_dash_0033D720,function,alta,F-0149
+0x0033D8B0,ai_control_return_to_idle_0033D8B0,function,alta,F-0149
+0x0033DA80,ai_control_try_sidestep_0033DA80,function,media,F-0149
+0x0033E760,ai_control_try_charge_cosmo_0033E760,function,media,F-0149
+0x0033E9D0,ai_control_distance_to_0033E9D0,function,alta,F-0149
+0x0033EB70,ai_control_update_0033EB70,function,alta,F-0149

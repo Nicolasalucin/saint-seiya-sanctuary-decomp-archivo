@@ -1,0 +1,17 @@
+address,name,kind,confidence,finding
+0x00101460,memory_allocator_init_00101460,function,media,F-0147
+0x0013A520,game_sequence_update_0013A520,function,media,F-0147
+0x00166320,stage_create_scenery_00166320,function,alta,F-0147
+0x0016C000,object_factory_by_type_0016C000,function,alta,F-0147
+0x001838D0,object_pool_reserve_001838D0,function,alta,F-0147
+0x0019AB10,character_select_update_0019AB10,function,alta,F-0147
+0x00268230,title_menu_load_files_00268230,function,alta,F-0147
+0x00274290,adx_cache_open_00274290,function,media,F-0147
+0x0028FEC0,battle_reserve_objects_0028FEC0,function,alta,F-0147
+0x002B15F0,control_get_fighter_002B15F0,function,alta,F-0145
+0x002B3260,player_control_free_move_002B3260,function,alta,F-0145
+0x0033E630,ai_control_try_walk_0033E630,function,alta,F-0145
+0x0037A0B0,pope_mode_update_0037A0B0,function,media,F-0147
+0x0037AE60,pope_mode_load_files_0037AE60,function,alta,F-0147
+0x00393810,memory_card_load_file_00393810,function,alta,F-0147
+0x003AE5A0,iop_load_card_and_pad_modules_003AE5A0,function,media,F-0147

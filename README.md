@@ -1,6 +1,6 @@
 # Saint Seiya: The Sanctuary (PS2, SLES-53201) — avance de la decompilación a C++20
 
-![A mano](https://img.shields.io/badge/escritas%20a%20mano-75%20%2F%2010786-blue)
+![A mano](https://img.shields.io/badge/escritas%20a%20mano-1076%20%2F%2010786-blue)
 ![Bibliotecas](https://img.shields.io/badge/clasificadas%20como%20biblioteca-3455%20%2F%2010786-lightgrey)
 ![Pantalla de idiomas](https://img.shields.io/badge/pantalla%20de%20idiomas-41/41-brightgreen)
 
@@ -19,15 +19,15 @@ sale del mapa de Ghidra y es aproximado.
 
 | Medida | Funciones | % | Barra |
 |---|---|---|---|
-| Escritas a mano en C++20 | 75 | 0,70 % | `░░░░░░░░░░░░░░░░░░░░` |
-| Reemplazos automáticos validados (código no publicado) | 1733 | 16,07 % | |
-| Total reemplazadas (a mano + automáticas) | 1808 | 16,76 % | |
+| Escritas a mano en C++20 | 1076 | 9,98 % | `░░░░░░░░░░░░░░░░░░░░` |
+| Reemplazos automáticos validados (código no publicado) | 6255 | 57,99 % | |
+| Total reemplazadas (a mano + automáticas) | 7331 | 67,97 % | |
 | Clasificadas como biblioteca (Sony SDK, CRI, libc, libm, libgcc) | 3455 | 32,03 % | `██████░░░░░░░░░░░░░░` |
 | Pantalla de selección de idioma | 41/41 | 100 % | `████████████████████` |
 
 ### Qué significa cada cifra
 - **Escritas a mano:** reescritas por una persona o asistente y comparadas con la traducción automática de la misma función
-  (mismas entradas al azar, mismas escrituras y llamadas). De las 75, **22 se ejecutaron dentro del juego** en las
+  (mismas entradas al azar, mismas escrituras y llamadas). De las 1076, **22 se ejecutaron dentro del juego** en las
   pruebas; el resto solo pasó el comparador.
 - **Reemplazos automáticos:** pasaje mecánico de la traducción, no código entendido ni escrito a mano. Se compararon con la
   misma traducción de la que salen (mismas entradas al azar); eso dice que, con esas entradas, el pasaje no cambió lo observable; nada más.
@@ -45,7 +45,9 @@ sale del mapa de Ghidra y es aproximado.
 ## Qué hay acá
 | Ruta | Contenido |
 |---|---|
-| `src/overrides/overrides.cpp` | Las funciones escritas a mano |
+| `src/overrides/overrides.cpp` | Las funciones escritas a mano de la pantalla de idiomas y los ayudantes |
+| `src/overrides/overrides_manual.cpp` | Indice y despacho de las demas funciones a mano |
+| `src/overrides/game/<modulo>/` | Esas funciones, repartidas por modulo segun `config/modules.csv` (con su evidencia) |
 | `docs/re/PROGRESO.md` | Tabla de funciones, nombres y confianza |
 | `docs/re/LIBRARIES.csv`, `docs/re/TRIAGE.csv` | Mapa de bibliotecas y clasificación de las 10786 |
 | `docs/formats/` | Formatos de los datos del disco |
