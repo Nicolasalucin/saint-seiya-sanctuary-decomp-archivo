@@ -1,4 +1,4 @@
-> **Repositorio archivado (2026-12-13).** El trabajo sigue en **[saint-seiya-sanctuary-recomp](https://github.com/Nicolasalucin/saint-seiya-sanctuary-recomp)**: ahí están el port jugable y el avance de la decompilación. Este repositorio queda como registro, en solo lectura.
+> **Repositorio archivado (2026-12-13).** El trabajo sigue en **[saint-seiya-sanctuary-decomp](https://github.com/Nicolasalucin/saint-seiya-sanctuary-decomp)**: ahí están el port jugable y el avance de la decompilación. Este repositorio queda como registro, en solo lectura.
 
 # Saint Seiya: The Sanctuary (PS2, SLES-53201) — avance de la decompilación a C++20
 
@@ -7,7 +7,7 @@
 ![Pantalla de idiomas](https://img.shields.io/badge/pantalla%20de%20idiomas-41/41-brightgreen)
 
 **¿Querés jugar?** El port jugable para Windows está en
-**[saint-seiya-sanctuary-recomp](https://github.com/Nicolasalucin/saint-seiya-sanctuary-recomp)**.
+**[saint-seiya-sanctuary-decomp](https://github.com/Nicolasalucin/saint-seiya-sanctuary-decomp)**.
 
 Este repositorio muestra cuánto del ejecutable del juego está reescrito en C++20 legible. No es un juego que se compile solo:
 se usa junto con el port, que traduce el ejecutable desde tu propia ISO.
