@@ -1,3 +1,5 @@
+> **Repositorio archivado (2026-12-13).** El trabajo sigue en **[saint-seiya-sanctuary-recomp](https://github.com/Nicolasalucin/saint-seiya-sanctuary-recomp)**: ahí están el port jugable y el avance de la decompilación. Este repositorio queda como registro, en solo lectura.
+
 # Saint Seiya: The Sanctuary (PS2, SLES-53201) — avance de la decompilación a C++20
 
 ![A mano](https://img.shields.io/badge/escritas%20a%20mano-1076%20%2F%2010786-blue)
